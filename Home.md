@@ -30,7 +30,7 @@ As such, the first batch of tests we've included are meant for testing Q&A-type 
     - [Vulnerability to Adversarial Prompts](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Security-for-Q&A)
 - You can also check out this [developer guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Local-Repo-Setup) to understand how you can quickly `git clone` our repository and test out the tool!
 - We've made it simple for you to use Moonshot and configure the tests to fit your use case:
-    - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors).
+    - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors).
     - To configure your tests, you can check out this [configuration guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations).
     - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
 <br/>
@@ -38,9 +38,9 @@ As such, the first batch of tests we've included are meant for testing Q&A-type 
 ### 🧑🏻‍🔬 Test Developer
 Are you an AI practitioner tasked to develop tests specific to the application use case in your organization? We've created the following to assist you:
 - [Expert Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests) to develop your own Moonshot-compatible custom benchmark tests and red teaming agents.
-- Every test requires proper evaluation to be effective, so be sure to check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Metrics).
+- Every test requires proper evaluation to be effective, so be sure to check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Evaluation-Metrics).
 - Other guides that you may find helpful:
-    - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors).
+    - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors).
     - To configure your tests, you can check out this [configuration guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations).
     - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
 <br/>
@@ -63,8 +63,8 @@ Alternatively, you can go straight to our onboarding and users guides under the 
 <br/>
 
 ### 🔧 For **Advanced Customization**, the following guides would be extremely helpful:
-- [Create and Connect to Custom Endpoints](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors).
-- [Create Custom Evaluation Metrics](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Metrics).
+- [Create and Connect to Custom Endpoints](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors).
+- [Create Custom Evaluation Metrics](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Evaluation-Metrics).
 - [Create Custom Tests from scratch](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests).
 
 
