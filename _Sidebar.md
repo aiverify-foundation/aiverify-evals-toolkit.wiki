@@ -2,8 +2,8 @@
 ## Moonshot User Guides
 - [Onboarding Guide for CI/CD Deployment](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment)
 - [Onboarding Guide for AWS CodeBuild Deployment](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-AWS-CodeBuild-Deployment)
-- [Basic User Guide - Configuring Moonshot for your Use Case](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations)
-- [Basic User Guide - Running Tests using Moonshot](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot)
+- [Basic User Guide - Moonshot Configurations](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations)
+- [Basic User Guide - Running Moonshot Tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests)
 - [Advanced User Guide - Create Custom Connectors for your Application Endpoint](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors)
 - [Advanced User Guide - Create Custom Evaluation Metrics for your tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Metrics)
 - [Expert User Guide - Create your own Moonshot Tests from scratch](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests)
