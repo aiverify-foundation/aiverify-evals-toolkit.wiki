@@ -13,8 +13,8 @@ Before jumping straight into the technical guides, below are some user personas 
 ## What is your User Persona?
 ### 🤖 CI/CD Developer
 If you are a CI/CD developer tasked to run safety tests on your LLM-based AI applications as part of your CI/CD workflow before production, you've come to the right place!
-- Check out this [deployment guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/How-to-Deploy-and-Run-Moonshot-in-CI-CD) to understand how you can easily deploy Moonshot in any CI/CD pipelines.
-- For organizations using **_AWS CodeBuild_**, you can check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/How-to-Deploy-and-Run-Moonshot-in-AWS-CodeBuild) instead.
+- Check out this [deployment guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment) to understand how you can easily deploy Moonshot in any CI/CD pipelines.
+- For organizations using **_AWS CodeBuild_**, you can check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-AWS-CodeBuild) instead.
     - If you are interested to contribute guides for other CI/CD platforms, kindly contact our Support Team at [info@aiverify.sg](mailto:info@aiverify.sg).
 - There will be certain configurations required to operationalize Moonshot in your pipeline, so be sure to check out the [configuration guide here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations) and [user guide to run Moonshot test](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot).
 <br/>
