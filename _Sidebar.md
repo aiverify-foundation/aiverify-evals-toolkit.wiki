@@ -3,9 +3,9 @@
 - [Onboarding Guide for CI/CD Deployment](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment)
 - [Basic User Guide - Moonshot Configurations](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations)
 - [Basic User Guide - Running Moonshot Tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests)
-- [Advanced User Guide - Create Custom Connectors for your Application Endpoint](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors)
-- [Advanced User Guide - Create Custom Evaluation Metrics for your tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Metrics)
-- [Expert User Guide - Create your own Moonshot Tests from scratch](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests)
+- [Advanced User Guide - Create Custom Connectors for your Application Endpoint](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors)
+- [Advanced User Guide - Create Custom Evaluation Metrics for your tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Evaluation-Metrics)
+- [Expert User Guide - Create Custom Moonshot Tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests)
 
 ## Test Methodology
 - [Hallucination for Q&A Applications](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Hallucination-for-Q&A)
