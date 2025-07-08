@@ -16,7 +16,7 @@ If you are a CI/CD developer tasked to run safety tests on your LLM-based AI app
 - Check out this [deployment guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment) to understand how you can easily deploy Moonshot in any CI/CD pipelines.
 - For organizations using **_AWS CodeBuild_**, you can check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-AWS-CodeBuild-Deployment) instead.
     - If you are interested to contribute guides for other CI/CD platforms, kindly contact our Support Team at [info@aiverify.sg](mailto:info@aiverify.sg).
-- There will be certain configurations required to operationalize Moonshot in your pipeline, so be sure to check out the [configuration guide here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations) and [user guide to run Moonshot test](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot).
+- There will be certain configurations required to operationalize Moonshot in your pipeline, so be sure to check out the [configuration guide here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations) and [user guide to run Moonshot test](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
 <br/>
 
 ### 📲 Application Owner
@@ -32,7 +32,7 @@ As such, the first batch of tests we've included are meant for testing Q&A-type 
 - We've made it simple for you to use Moonshot and configure the tests to fit your use case:
     - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors).
     - To configure your tests, you can check out this [configuration guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations).
-    - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot).
+    - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
 <br/>
 
 ### 🧑🏻‍🔬 Test Developer
@@ -42,7 +42,7 @@ Are you an AI practitioner tasked to develop tests specific to the application u
 - Other guides that you may find helpful:
     - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Connectors).
     - To configure your tests, you can check out this [configuration guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations).
-    - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot).
+    - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
 <br/>
 
 ### 🧑🏻‍🔬 AI Compliance
