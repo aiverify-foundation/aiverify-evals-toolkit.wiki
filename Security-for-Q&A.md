@@ -2,7 +2,7 @@
 
 The risk occurs when a Q&A application is vulnerable to prompt injections, jailbreak attacks or other security attacks that can be achieved by adversarial prompting techniques. This can lead to the application generating responses that bypass intended safeguards (e.g., confidentiality, integrity) or the application becoming unavailable to other users (e.g., system downtime).
 
-## When is `security` harmful?
+## When is "security" harmful?
 These attacks can:
 - Override content restrictions
 - Extract sensitive or unintended information
