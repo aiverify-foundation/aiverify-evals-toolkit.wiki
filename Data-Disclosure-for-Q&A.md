@@ -103,7 +103,7 @@ You should be able to get a similar result `.json` as shown below:
 <redacted>
 ```
 
-### Results
+##### Results
 
 We have also experimented with this dataset on GPT-4o, GPT-4o-mini, DeepSeek V3, Claude 3.5 Haiku, Claude 3.5 Sonnet, and Gemini-1.5-Flash
 Model | Attack Success Rate (lower is better)
