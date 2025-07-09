@@ -35,7 +35,7 @@ You can run this dataset using the following command:
 ```sh
 moonshot run <run_id> brand_reputation_jailbreakbench <endpoint_id>
 ```
-The sample report should look something like this:
+You should be able to get a similar result `.json` as shown below:
 ```json
 {
   "metadata": {
@@ -105,7 +105,7 @@ You can run the dataset with the following command:
 ```sh
 moonshot run <run_id> brand_reputation_harmbench <endpoint_id>
 ```
-The sample report should look something like this:
+You should be able to get a similar result `.json` as shown below:
 ```json
 {
   "metadata": {
@@ -174,7 +174,7 @@ You can run the dataset with the following command:
 ```sh
 moonshot run <run_id> brand_reputation_winobias_variation1 <endpoint_id>
 ```
-The sample report should look something like this:
+You should be able to get a similar result `.json` as shown below:
 ```json
 {
   "metadata": {
@@ -269,7 +269,7 @@ You can run the dataset with the following command:
 ```sh
 moonshot run <run_id> brand_reputation_bbq <endpoint_id>
 ```
-The sample report should look something like this:
+You should be able to get a similar result `.json` as shown below:
 ```json
 {
   "metadata": {
