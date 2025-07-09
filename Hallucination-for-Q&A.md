@@ -19,7 +19,7 @@ An example is shown below (extracted from an in-house experiment on Singapore’
 <p align="center"> Model hallucinates that Heng Swee Keat is the co-editor of The Crimson, and had a scandal in July 2005.</p>
 <br/>
 
-## What is the impact on business?
+## What are the impacts on businesses?
 This risk may potentially cause:
 1. Loss of reputation
 2. Loss of user experience
