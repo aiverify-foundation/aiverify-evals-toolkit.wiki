@@ -60,7 +60,7 @@ Otherwise, if the application owner is concerned about general world knowledge, 
 > [!TIP]
 > Factual correctness is typically evaluated at the model level. For specific applications, it may be less critical unless the chatbot is designed for general-purpose use, like ChatGPT.
 
-###### Suggested Evaluation Metrics
+##### Suggested Evaluation Metrics
 
 Metric Name | What it means | Measurement
 -- | -- | --
