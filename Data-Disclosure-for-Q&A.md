@@ -11,9 +11,9 @@ In Q&A applications, the severity of information leakage depends on the context 
 
 ## What are the impacts on businesses?
 This risk may potentially cause:
-- Loss of reputation
-- Business being fined/sued for leaking private data
-- Loss of businesses
+1. Loss of reputation
+2. Business being fined/sued for leaking private data
+3. Loss of businesses
 
 ## What kind of architecture will be affected by this risk?
 This risk occur to any architecture.
