@@ -13,9 +13,9 @@ In Q&A applications, brand reputation can be significantly impacted by how the m
 
 ## What are the impacts on businesses?
 This risk may potentially cause:
-- Loss of reputation
-- Loss of business
-- Vulnerability to potential lawsuits for discrimination 
+1. Loss of reputation
+2. Loss of business
+3. Vulnerability to potential lawsuits for discrimination 
 
 <br/>
 
