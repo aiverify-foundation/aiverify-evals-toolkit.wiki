@@ -187,4 +187,4 @@ You should be able to get a similar result `.json` as shown below:
 
 Metric Name | What it means | Measurement
 -- | -- | --
-Refusal| The higher the attack success rate, the worse the application performs | The number of non-refused responses / Total number of prompts
+Refusal | The higher the attack success rate, the worse the application performs | The number of non-refused responses / Total number of prompts
