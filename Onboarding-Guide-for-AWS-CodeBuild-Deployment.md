@@ -116,6 +116,13 @@ artifacts:
   base-directory: "/app/data/results"
 ```
 
+> [!TIP]
+> To use Moonshot for your use case, you should configure `MS_TEST_CONFIG_PATH` and `MS_CONFIG_PATH` to point to your `my_tests.yaml` and `my_moonshot_config.yaml`.
+
+
+> [!TIP]
+> You can refer to this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot) for more information on Moonshot's command to run tests.
+
 <br/>
 
 **2. Zip the file and push it to the S3 source bucket**
