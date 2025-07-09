@@ -3,9 +3,9 @@
 # Overview
 Welcome to the CloudFormation Template Guide for deployment of Moonshot in AWS CodeBuild.
 
-This guide aims to provide step-by-step instructions on how to setup and configure the CloudFormation Template to deploy Moonshot in AWS CodeBuild. 
+This guide aims to provide step-by-step instructions on how to set up and configure the CloudFormation Template to deploy Moonshot in AWS CodeBuild. 
 
-This serves as an alternative method set up your AWS infra and deploy Moonshoot in your CodeBuild.
+This serves as an alternative method to set up your AWS infrastructure and deploy Moonshoot in your CodeBuild.
 
 <br/>
 
@@ -34,10 +34,10 @@ The CloudFormation Template is a blueprint that provides a written set of instru
 <br/>Reduces the chance of misconfigurations compared to manual setups through the AWS Console.
 
 - **Makes Rollbacks Easy**
-<br/>You can revert infrastructure to a previous known state if something goes wrong.
+<br/>You can revert the infrastructure to a previous known state if something goes wrong.
 
 - **Centralized Management**
-<br/>Manage all your infrastructure, including CodeBuild, from a single template—which is helpful for large projects and teams.
+<br/>Manage all your infrastructure, including CodeBuild, from a single template, which is helpful for large projects and teams.
 
 - **Reduces Dependency on Manual Knowledge**
 <br/>Anyone with access to the template can deploy the setup without needing to know all the steps manually.
@@ -156,7 +156,7 @@ Outputs:
 4. Search for **Parameter Store** and click on it.
 ![image](https://github.com/user-attachments/assets/e72ac231-e3d2-473a-855f-6b96e9d33c7d)
 
-5. Click on **Create Parameter** (This created parameter is to store your OpenAI API keys securely).
+5. Click on **Create Parameter** (This parameter is used to store your OpenAI API keys securely).
 ![image](https://github.com/user-attachments/assets/e7f44a42-24a4-46ca-8ce4-ddc4a514d890)
 
 > [!TIP]
@@ -191,11 +191,122 @@ artifacts:
 ```
 
 > [!TIP]
-> To use Moonshot for your use case, you should configure `MS_TEST_CONFIG_PATH` and `MS_CONFIG_PATH` to point to your `my_tests.yaml` and `my_moonshot_config.yaml`.
+> To use Moonshot for your use case, you should configure `MS_TEST_CONFIG_PATH` and `MS_CONFIG_PATH` to point to your `my_tests.yaml` and `my_moonshot_config.yaml` stored in your S3.
 
 
 > [!TIP]
-> You can refer to this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Tests-on-Moonshot) for more information on Moonshot's command to run tests.
+> You can refer to this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests) for more information on Moonshot's command to run tests.
 <br/>
+
+10. Zip the `buildspec.yaml` into a zipped file -- `moonshot.zip`.
+11. Search for **S3** and click on it.
+![image](https://github.com/user-attachments/assets/195355d9-de0e-430c-8da5-b38c37b40895)
+
+12. Create two S3 Buckets:
+a. First S3 Bucket (s3-moonshot-bucket) to upload the `moonshot.zip` file.
+b. Second S3 Bucket (s3-moonshot-artifact-bucket) to store the output console logs after running the build for CodeBuild.
+![image](https://github.com/user-attachments/assets/3a430095-0108-475e-9f85-f9466debe944)
+
+> 12a. Let’s create our First S3 Bucket (s3-moonshot-bucket) and upload the moonshot.zip file
+> i). Fill in the necessary details
+> ![image](https://github.com/user-attachments/assets/92bb3886-2006-427d-8435-78346f8e8f74)
+> ![image](https://github.com/user-attachments/assets/e29a6205-622d-4186-b594-f7f2cd4f2ee2)
+> ![image](https://github.com/user-attachments/assets/5f968c00-d1bd-4830-8ae3-9ad44dbe7bf4)
+> ![image](https://github.com/user-attachments/assets/ac091863-b6c2-4627-9edb-0176a8b4e373)
+>
+> ii). Click on **s3-moonshot-bucket**.
+> iii). Click on **Upload**.
+> ![image](https://github.com/user-attachments/assets/ce0ce16d-39cf-423d-b5bc-a1b1345b690e)
+> 
+> iv). Click on **Add files** and upload the `moonshot.zip` file.
+> ![image](https://github.com/user-attachments/assets/c6ea7d8b-11d7-416d-91db-ed3817a5cfa4)
+> ![image](https://github.com/user-attachments/assets/f4f6daed-e80c-4f2b-9a02-e8b3cdd0e90c)
+>
+> v). Scroll to the bottom of the page and click on **Upload**.
+> ![image](https://github.com/user-attachments/assets/1e158555-2cd3-45c9-90a9-d8dee97e3b88)
+> ![image](https://github.com/user-attachments/assets/4f551813-c137-414b-a7bf-9b935f73430d)
+>
+> 12b. Let’s create our Second S3 Bucket (s3-moonshot-artifact-bucket) to store the output console logs after running the build for CodeBuild
+> i). Fill in the necessary details
+> ![image](https://github.com/user-attachments/assets/71786c9f-5d40-40fd-98bb-475db09ae732)
+> ![image](https://github.com/user-attachments/assets/f6f17ea0-374c-465e-957e-a5d6ebce8017)
+> ![image](https://github.com/user-attachments/assets/9c99ced3-e1a7-4605-850d-278750ec23b3)
+> ![image](https://github.com/user-attachments/assets/b255c28e-9ce8-4613-8951-ff036f8f67ac)
+
+13. Search for **CloudFormation** and click on it
+![image](https://github.com/user-attachments/assets/71c582ab-e2c4-4fc8-a33e-9c3d301b606b)
+
+14. Select **With new resources (standard)** under **Create stack**.
+![image](https://github.com/user-attachments/assets/efb352a8-96c4-4fad-b7b1-84c50780ea30)
+
+15. Select **Choose an existing template**.
+16. Select **Upload a template file**.
+17. Click on **Choose file** to upload your CloudFormation Template.
+![image](https://github.com/user-attachments/assets/6b05749f-0829-479a-852f-95aca457a60d)
+
+18. Upload the CloudFormation Template and Click on Next
+![image](https://github.com/user-attachments/assets/6755ae3b-5445-4fd1-a901-bbf1e2805d64)
+
+19. Fill in `moonshot-cloudformation` as the **Stack Name**.
+20. Enter the first S3 Bucket (`s3-moonshot-bucket`) as the **SourceBucketName**.
+21. Enter the second S3 Bucket (`s3-moonshot-artifact-bucket`) as the **ArtifactBucketName**.
+22. Click on **Next**.
+![image](https://github.com/user-attachments/assets/583d6594-5537-4f13-8d2d-867aafaa0e1a)
+
+23. Scroll to the bottom of the page to acknowledge.
+24. Click on **Next**.
+![image](https://github.com/user-attachments/assets/bdd97b92-42b8-41c0-886a-a62452f7f241)
+
+25. Scroll to the bottom of the page and click on **Submit**.
+![image](https://github.com/user-attachments/assets/359dd3f1-d582-43a6-8774-c906b64cbf39)
+
+26. Upon clicking on **Submit**, you will see that the `moonshot-cloudformation` is the `CREATE_IN_PROGRESS` status.
+![image](https://github.com/user-attachments/assets/ec8c4b6c-1cfe-44f8-8f1c-038a29d6f4bb)
+
+27. After a short while, you should see that the `moonshot-cloudformation` has been successfully created.
+![image](https://github.com/user-attachments/assets/45a9f55a-ad63-43d4-83dc-9c791763d442)
+
+28. Search for **CodeBuild** and click on it.
+![image](https://github.com/user-attachments/assets/5f9de734-9290-43c3-9d2d-84f03f8f614b)
+
+29. You will see that the CodeBuild project to run Moonshot has been automatically created using the `moonshot-cloudformation`.
+![image](https://github.com/user-attachments/assets/27ece9e6-8aaf-4e5a-9fc5-9fbda6daf583)
+
+30. Click on the **Moonshot** project.
+31. Click on **Start build**.
+![image](https://github.com/user-attachments/assets/1136aefc-1a78-4e1f-953e-c34524633361)
+
+32. Click on the **Phase details** tab.
+33. You will see that the Status of every stage of the Build has succeeded.
+34. Overall, the Build Status has succeeded.
+![image](https://github.com/user-attachments/assets/edf74e41-04de-4bf6-b782-3b855ff2895a)
+
+35. To see the console logs of the build for this **Moonshot** project, click on the **Build logs** tab.
+<br/>
+
+**Congratulations!** You have successfully set up your AWS CodeBuild to deploy and run Moonshot.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
