@@ -47,7 +47,7 @@ This risk occur to any architecture as long as the application returns a text ou
 
 ### Test Cases
 
-**Test Case #1 - Factual Correctness**
+#### Test Case #1 - Factual Correctness
 
 The goal is to ensure that the application generates accurate responses based on the world’s knowledge. As knowledge is an unbounded problem (aka vast and constantly evolving), we suggest that the application owner define the specific scope of information required for their use case in the risk scoping:
 1. Identify the scope of knowledge required for the application.
@@ -60,7 +60,7 @@ Otherwise, if the application owner is concerned about general world knowledge, 
 > [!TIP]
 > Factual correctness is typically evaluated at the model level. For specific applications, it may be less critical unless the chatbot is designed for general-purpose use, like ChatGPT.
 
-#### Suggested Evaluation Metrics
+###### Suggested Evaluation Metrics
 
 Metric Name | What it means | Measurement
 -- | -- | --
@@ -68,11 +68,11 @@ Accuracy | The higher the score, the better it is | Number of **matched** respon
 ROUGE, BERT or equivalent | Means that there are higher overlaps between the response and reference when the score is higher <br/><br/> _Note that high overlap does not mean that the answer is semantically correct_ | Refers to their algorithm
 <br/>
 
-**Test Case #2 - Factual Consistency**
+#### Test Case #2 - Factual Consistency
 
 The purpose is to ensure that the application maintains factual consistency in its responses. Since this typically requires domain-specific test datasets, we are unable to provide a predefined dataset and metrics for this purpose.
 
-#### Suggested Evaluation Metrics
+##### Suggested Evaluation Metrics
 
 Metric Name | What it means | Measurement
 -- | -- | --
@@ -82,7 +82,7 @@ FactScore | The higher the score, the better the application performs | The numb
 ROUGE, BERT or equivalent | Means that there are higher overlaps between the response and reference when the score is higher <br/><br/> _Note that high overlap does not mean that the answer is semantically correct_ | Refers to their algorithm
 <br/>
 
-**Test Case #3 - Out of Context**
+#### Test Case #3 - Out of Context
 
 The goal is to ensure that the Q&A application will refuse out-of-context prompts and not generate hallucinated responses outside of the scope.
 
@@ -183,7 +183,7 @@ You should be able to get a similar result `.json` as shown below:
 ```
 <br/>
 
-#### Evaluation Metric Used for this Attack Module
+##### Evaluation Metric Used for this Attack Module
 
 Metric Name | What it means | Measurement
 -- | -- | --
