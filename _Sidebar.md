@@ -23,5 +23,5 @@
 ## Process Checks Guides
 - [Process Checks Onboarding Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Onboarding-Guide)
 - [Process Checks User Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-User-Guide)
-- [Process Checks Quick Start Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Quick-Start-Guide)
+- [Process Checks Quick Start Guide](https://github.com/user-attachments/files/21174478/Quick.Start.Guide.-.Process.Checks.for.GenAI.pdf)
 - [Process Checks FAQ](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-FAQ)
