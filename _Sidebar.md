@@ -23,4 +23,3 @@
 ## Process Checks Guides
 - [Process Checks Onboarding Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Onboarding-Guide)
 - [Process Checks Quick Start Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Quick-Start-Guide)
-- [Process Checks FAQ](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-FAQ)
