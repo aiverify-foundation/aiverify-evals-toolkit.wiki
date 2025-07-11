@@ -53,9 +53,7 @@ For more information, be sure to check out the [framework here](https://aiverify
 This application is available as a separate Docker image that compliance folks can easily download and deploy in your laptop.
 
 - To understand how you can use the Process Checks application, you can check out this [onboarding guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Onboarding-Guide).
-- Other guides that you may find helpful:
-    - [A quick start guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Quick-Start-Guide) to get you up and running.
-    - If you face common problems, be sure to check out our [FAQ](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-FAQ).
+- Alternatively, you can download the [Quick Start Guide here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Quick-Start-Guide) to get yourself up and running.
 <br/>
 
 ### 🔍 Explore Our Resources
