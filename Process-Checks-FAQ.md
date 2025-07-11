@@ -143,7 +143,7 @@ docker cp ./process_checks_backup process_checks:/app/sessions
 docker ps
 ```
 
-- Verify you're accessing the correct URL: `http://localhost:8501`
+- Verify you're accessing the correct URL: http://localhost:8501
 - If you used a different port in the docker run command, update the URL accordingly
 
 ### Can I use a different port?
