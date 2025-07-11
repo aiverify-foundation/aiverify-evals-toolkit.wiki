@@ -4,9 +4,9 @@
 This tool helps you assess and document the responsible AI practices you have implemented in deploying your Generative AI application, and generates a summary report. The tool is based on the [AI Verify Testing Framework](https://aiverifyfoundation.sg/what-is-ai-verify/) with a focus on Generative AI.
 
 ### Who should use this tool?
-a. **AI Application Owners/Developers** looking to demonstrate and document responsible AI governance practices. 
-b. **Internal Compliance Teams** looking to ensure responsible AI practices have been implemented.
-c. **External Auditors** looking to validate your clients' implementation of responsible AI practices
+- **AI Application Owners/Developers** looking to demonstrate and document responsible AI governance practices. 
+- **Internal Compliance Teams** looking to ensure responsible AI practices have been implemented.
+- **External Auditors** looking to validate your clients' implementation of responsible AI practices
 
 <br/>
 
