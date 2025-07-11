@@ -267,17 +267,17 @@ Welcome to our Frequently Asked Questions (FAQ) section! This resource offers qu
 **1. Why are some processes in the process checks not in sequence or appear to be missing (e.g., Fairness started with 7.2 instead of 7.1)?**
 
 The AI Verify Testing Framework contains questions for both Traditional AI and Generative AI. The questions in this tool only covers Generative AI questions.
-<br/>
+<br/><br/>
 
 **2. Can I update my application details after starting?**
 
 Yes, you can update your Application Name and Application Description in Step 3 (Complete Process Checks) and Step 5 (Generate Report).
-<br/>
+<br/><br/>
 
 **3. Where can I view the technical test results in the Summary Report?**
 
 You can view your technical test results under the Safety principle in the summary report.
-<br/>
+<br/><br/>
 
 **4. How do I generate summary reports for multiple applications / workspaces while keeping my responses fixed for selected Principle(s)?**
 
