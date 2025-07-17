@@ -3,12 +3,12 @@
 # Git Clone
 1. Do a git clone:
 ```sh
-git clone git@github.com:aiverify-foundation/ms-v1.git
+git clone git@github.com:aiverify-foundation/moonshot-cicd.git
 ```
 
 2. Change working directory:
 ```sh
-cd ms-v1
+cd moonshot-cicd
 ```
 
 3. Create a virtual environment before installing the requirements:
