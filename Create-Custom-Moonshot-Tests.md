@@ -168,7 +168,7 @@ def load_modules(self) -> None:
         
         # Load metric
         if self.met_id:
-            self.metric_instance = ModuleLoader.load(self.met_id["name"], ModuleTypes.METRIC)
+            self.metric_instance, _ = ModuleLoader.load(self.met_id["name"], ModuleTypes.METRIC)
             self.metric_instance.update_metric_params(self.met_id.get("params", {}))
         else:
             raise ValueError("Metric ID is not provided.")
