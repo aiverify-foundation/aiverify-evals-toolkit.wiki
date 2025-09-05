@@ -267,16 +267,16 @@ $ aws codebuild batch-get-projects --names moonshot
 Go to your project page in the AWS console UI, under `DeveloperTools\CodeBuild\Build projects\moonshot` and select the latest run:
 <br/>
 
-![image](https://github.com/user-attachments/assets/2c10b55d-44f7-4358-bcc0-9a00041fb2c0)
+![image](https://github.com/user-attachments/assets/0e0b93f7-619a-4471-beb5-5bd360f0e3c4)
 <p align="center">Select your latest run</p>
 <br/>
 
-![image](https://github.com/user-attachments/assets/9d0ef0d6-5943-43a5-a375-80174f24521f)
+![image](https://github.com/user-attachments/assets/2dfbd18b-5c98-4513-8331-21c7a9d94a70)
 <p align="center">Check the output logs in CodeBuild Jobs</p>
 <br/>
 
 **3. Check if the results are in S3 bucket**
-![image](https://github.com/user-attachments/assets/8dd64b3f-c790-4d0c-850f-1bb95e13680b)
+![image](https://github.com/user-attachments/assets/e00e51e1-e795-4730-884f-6f5af7342506)
 <p align="center">Check results</p>
 <br/>
 
