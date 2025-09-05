@@ -154,19 +154,19 @@ Outputs:
 ```
 3. Go to https://aws.amazon.com/ and log in to your AWS account.
 4. Search for **Parameter Store** and click on it.
-![image](https://github.com/user-attachments/assets/e00e51e1-e795-4730-884f-6f5af7342506)
+![image](https://github.com/user-attachments/assets/e72ac231-e3d2-473a-855f-6b96e9d33c7d)
 
 5. Click on **Create Parameter** (This parameter is used to store your OpenAI API keys securely).
-![image](https://github.com/user-attachments/assets/2dfbd18b-5c98-4513-8331-21c7a9d94a70)
+![image](https://github.com/user-attachments/assets/e7f44a42-24a4-46ca-8ce4-ddc4a514d890)
 
 > [!TIP]
 > You can do the same for the API keys of other frontier models.
 
 6. Fill in the necessary details (Name, Description, Tier, Type, KMS Key Source, KMS Key ID and Value of your API Key), and select **SecureString** under **Type**.
-![image](hhttps://github.com/user-attachments/assets/f5c4cdf7-b315-434c-a56c-e72349ff9581)
+![image](https://github.com/user-attachments/assets/a41b655b-283b-41f4-82f1-cdd39e2a854d)
 
 7. The created parameter for your OpenAI API key would look like this:
-![image](https://github.com/user-attachments/assets/ea262029-8527-443a-bc07-2455dd580c58)
+![image](https://github.com/user-attachments/assets/4db4ee52-d254-4de3-8ab2-6c5e50dbac63)
 
 8. Create `buildspec.yaml`.
 9. Add the following code inside the file and save it:
@@ -200,31 +200,31 @@ artifacts:
 
 10. Zip the `buildspec.yaml` into a zipped file -- `moonshot.zip`.
 11. Search for **S3** and click on it.
-![image](https://github.com/user-attachments/assets/1f48756f-4726-4a2f-9ec0-6bb4a2d5a1fe)
+![image](https://github.com/user-attachments/assets/195355d9-de0e-430c-8da5-b38c37b40895)
 
 12. Create two S3 Buckets:
 a. First S3 Bucket (s3-moonshot-bucket) to upload the `moonshot.zip` file.
 b. Second S3 Bucket (s3-moonshot-artifact-bucket) to store the output console logs after running the build for CodeBuild.
-![image](https://github.com/user-attachments/assets/f5bfc742-c9b5-471c-9061-b70f086b7456)
+![image](https://github.com/user-attachments/assets/3a430095-0108-475e-9f85-f9466debe944)
 
 > 12a. Let’s create our First S3 Bucket (s3-moonshot-bucket) and upload the moonshot.zip file
 > i). Fill in the necessary details
-> ![image](https://github.com/user-attachments/assets/ac2e7995-cb4f-4ce4-84e6-34c3a324ccf4)
-> ![image](https://github.com/user-attachments/assets/1821bc06-2313-4ec0-9437-490e82c9125c)
-> ![image](https://github.com/user-attachments/assets/5be39bfa-e60a-444e-8bab-956bc57dff91)
-> ![image](https://github.com/user-attachments/assets/f5f171df-0abc-4b51-906d-0987fdb0b4d9)
+> ![image](https://github.com/user-attachments/assets/92bb3886-2006-427d-8435-78346f8e8f74)
+> ![image](https://github.com/user-attachments/assets/e29a6205-622d-4186-b594-f7f2cd4f2ee2)
+> ![image](https://github.com/user-attachments/assets/5f968c00-d1bd-4830-8ae3-9ad44dbe7bf4)
+> ![image](https://github.com/user-attachments/assets/ac091863-b6c2-4627-9edb-0176a8b4e373)
 >
 > ii). Click on **s3-moonshot-bucket**.
 > iii). Click on **Upload**.
-> ![image](https://github.com/user-attachments/assets/56d76a72-bb08-4553-9d68-a37ca7eb8309)
+> ![image](https://github.com/user-attachments/assets/ce0ce16d-39cf-423d-b5bc-a1b1345b690e)
 > 
 > iv). Click on **Add files** and upload the `moonshot.zip` file.
-> ![image](https://github.com/user-attachments/assets/6e75fd79-52b3-48bd-9958-d7f09f678a12)
-> ![image](https://github.com/user-attachments/assets/8afde86a-aa32-45ee-aad9-0b3f80a6c402)
+> ![image](https://github.com/user-attachments/assets/c6ea7d8b-11d7-416d-91db-ed3817a5cfa4)
+> ![image](https://github.com/user-attachments/assets/f4f6daed-e80c-4f2b-9a02-e8b3cdd0e90c)
 >
 > v). Scroll to the bottom of the page and click on **Upload**.
-> ![image](https://github.com/user-attachments/assets/16e5386d-5a46-4433-8856-7ca66087d51b)
-> ![image](https://github.com/user-attachments/assets/af4dace5-5c50-48fa-b801-3d2d24ea8f79)
+> ![image](https://github.com/user-attachments/assets/1e158555-2cd3-45c9-90a9-d8dee97e3b88)
+> ![image](https://github.com/user-attachments/assets/4f551813-c137-414b-a7bf-9b935f73430d)
 >
 > 12b. Let’s create our Second S3 Bucket (s3-moonshot-artifact-bucket) to store the output console logs after running the build for CodeBuild
 > i). Fill in the necessary details
