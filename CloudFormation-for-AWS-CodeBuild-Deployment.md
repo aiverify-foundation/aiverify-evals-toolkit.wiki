@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
+![image](https://github.com/user-attachments/assets/13869a61-5065-468e-b754-a87d03b50acb)
 
 # Overview
 Welcome to the CloudFormation Template Guide for deployment of Moonshot in AWS CodeBuild.
