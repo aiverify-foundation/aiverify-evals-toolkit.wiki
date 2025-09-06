@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/c318677b-70ea-40d5-8f4f-f64031248e88)
+![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
 
 # Introduction to Moonshot
 Welcome to the Customer Onboarding Guide for integrating Moonshot into your existing Continuous Integration and Continuous Deployment (CI/CD) pipelines.  
