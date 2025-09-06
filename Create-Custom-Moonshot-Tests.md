@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/dc542a24-f330-4ea2-81ce-e49ade4f7de9)
+![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
 
 # Overview
 This guide explains how to create your custom tests, including benchmark datasets, red team attack modules and evaluation metrics.
