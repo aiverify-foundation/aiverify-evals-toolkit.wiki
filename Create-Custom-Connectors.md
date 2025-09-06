@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/47eafab2-7274-402e-8be5-cf708daa18a0)
+![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
 
 # Overview
 This guide explains how to create a custom connector for your application/system endpoint. By the end of this tutorial, you should be able to create your connector to connect to your application/system. Note that the sample codes are for users to connect to an application via an HTTP POST request. Feel free to modify the code to suit your needs.
