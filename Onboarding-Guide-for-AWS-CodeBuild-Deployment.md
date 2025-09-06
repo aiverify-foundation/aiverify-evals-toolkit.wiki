@@ -292,7 +292,7 @@ Go to your project page in the AWS console UI, under `DeveloperTools\CodeBuild\B
 **1. Go to Developer Tools > CodeBuild > Build projects > Create build project**
 
 > 1.1 Enter "moonshot" as the project name.
-> ![image](https://github.com/user-attachments/assets/78e049fe-dd03-46f7-beb6-2bf7608bca66)
+> ![image](https://github.com/user-attachments/assets/5b90dc87-7f67-4782-9e2f-fd2520d3ba10)
 > <p align="center">Create build project</p>
 > <br/>
 
@@ -303,29 +303,29 @@ Go to your project page in the AWS console UI, under `DeveloperTools\CodeBuild\B
 > 2.2 Choose the bucket you created earlier.
 
 > 2.3 For S3 object key, enter `moonshot.zip`.
-> ![image](https://github.com/user-attachments/assets/ba99e068-05a5-4fac-b845-be8934be3461)
+> ![image](https://github.com/user-attachments/assets/5cda9c96-386e-4015-802a-b6a1e2c14607)
 > <p align="center">Set up tp read from S3 bucket</p>
 > <br/>
 
 **3. Update the Environment section**
 
 > 3.1 Update the Environment section with the following selections:
-> ![image](https://github.com/user-attachments/assets/3d6afa4a-1a7d-4443-bab7-ca3994db2684)
+> ![image](https://github.com/user-attachments/assets/28dc1135-3d47-44d1-9ef2-f553d108725d)
 > <p align="center">Set up the Environment section</p>
 > <br/>
 
 > 3.2 Select the container registry that you have pushed the image to:
-> ![image](https://github.com/user-attachments/assets/4b168fb8-92a9-4fb4-829d-ff5b13f210c3)
+> ![image](https://github.com/user-attachments/assets/91b59b6c-4b38-4143-b272-65f5292f836e)
 > <p align="center">Set up the container registry</p>
 > <br/>
 
 > 3.3 Select the appropriate role
-> ![image](https://github.com/user-attachments/assets/d7d9ae9e-4de5-403f-a823-9ab13586f4ea)
+> ![image](https://github.com/user-attachments/assets/0a41ef9e-d1f6-4c51-9cc6-4bf7835990bd)
 > <p align="center">Select service role</p>
 > <br/>
 
 > 3.4 Update environment variables
-> ![image](https://github.com/user-attachments/assets/1361e4d2-7dc2-4c63-ab72-7c48bafb7c09)
+> ![image](https://github.com/user-attachments/assets/ba787a39-07fc-4bcb-ac5f-19130864ea56)
 > <p align="center">Set up environment variables</p>
 > <br/>
 
