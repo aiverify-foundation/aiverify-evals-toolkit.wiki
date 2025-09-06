@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/e4f29659-8e37-41f1-a587-b4f33ad189cf)
+![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
 
 # Overview
 This guide explains how to run Moonshot Tests straight out of the box. Please complete the onboarding process to set up Moonshot in your CI/CD before running the first test. You may refer to this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment).
