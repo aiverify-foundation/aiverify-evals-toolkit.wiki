@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/3c88d2f8-f0d3-4591-a00b-704e05503f0b)
+![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
 
 # Overview
 This guide explains how to create a custom evaluation metric for your safety evaluation test. By the end of this tutorial, you should be able to create your own evaluation metrics to evaluate your prompt responses. Note that the sample codes are meant for users to refer to while developing the evaluation metrics. Feel free to modify the code to suit your needs.
