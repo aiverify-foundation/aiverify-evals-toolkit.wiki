@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/0671727f-56df-43f9-b3c0-a2285349ae83)
+![image](https://github.com/user-attachments/assets/b0a93ca2-758e-46f7-847c-6328df306b95)
 
 # Overview
 This guide explains to you the different configurations available in `moonshot_config.yaml` and `tests.yaml`, and how you can modify them to customize your evaluation setup benchmark tests and red team attacks. Please complete the onboarding process to set up Moonshot in your CI/CD before configuring your evaluation set up. You may refer to this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment).
