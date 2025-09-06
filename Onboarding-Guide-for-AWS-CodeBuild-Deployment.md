@@ -332,17 +332,17 @@ Go to your project page in the AWS console UI, under `DeveloperTools\CodeBuild\B
 **4. Configure Buildspec**
 
 > 4.1 Select the "Use a buildspec file" option and leave the file name blank. This is because you have uploaded the `buildspec.yaml` to S3 earlier.
-> ![image](https://github.com/user-attachments/assets/2ccbba30-3cd8-40ef-af2f-6e8ddd134368)
+> ![image](https://github.com/user-attachments/assets/6b410c7e-713c-4b60-91af-990aff583ea6)
 > <p align="center">Set up buildspec</p>
 > <br/>
 
 **5. Configure the Artifacts**
-![image](https://github.com/user-attachments/assets/6a921c2b-9d61-4e33-9c4c-a1e283a8394b)
+![image](https://github.com/user-attachments/assets/8e2850b0-67bf-4ae7-a1fd-6bb01a6ba3a3)
 <p align="center">Set up artifacts</p>
 <br/>
 
 **6. Configure log streams**
-![image](https://github.com/user-attachments/assets/cabb4a7f-3703-4dc1-879f-fe06a913316c)
+![image](https://github.com/user-attachments/assets/2ef27593-9cf6-4d89-979a-594a15910f8e)
 <p align="center">Set up CloudWatch logs</p>
 <br/>
 
@@ -355,17 +355,17 @@ Go to your project page in the AWS console UI, under `DeveloperTools\CodeBuild\B
 **1. Run the Moonshot Project from Developer Tools > CodeBuild > Build Projects > Moonshot**
 
 > 1.1 Click on the 'Start Build' button
-> ![image](https://github.com/user-attachments/assets/e781a818-f51d-48c0-a460-a06b7c45eccd)
+> ![image](https://github.com/user-attachments/assets/13b83811-cedc-4ae4-9595-75514ffad2ea)
 > <p align="center">Start Moonshot build</p>
 > <br/>
 
 **2. Check the outputs in the CloudWatch logs**
-![image](https://github.com/user-attachments/assets/4d019a59-0ddb-4c13-8700-46a15c7d6472)
+![image](https://github.com/user-attachments/assets/c8e3ed5b-f2cd-4b5b-8304-1edc66194915)
 <p align="center">Check CloudWatch logs</p>
 <br/>
 
 **3. Check that the output files are stored in S3**
-![image](https://github.com/user-attachments/assets/6bfb1a25-5d0c-4760-ac33-dadf3985d2b0)
+![image](https://github.com/user-attachments/assets/fe0b6a53-56fe-4e3c-8722-e6490b89c8f0)
 <p align="center">Run outputs in S3 bucket</p>
 <br/>
 
