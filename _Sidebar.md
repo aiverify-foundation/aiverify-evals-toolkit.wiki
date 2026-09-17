@@ -1,8 +1,8 @@
 # Project Moonshot
 ## (New) AI Verify Evals Toolkit User Guides
-- [Installation Guide]
-- [User Guide]
-- [Developer Guide to Create Custom Benchmark Tests]
+- [AI Verify Evals Toolkit Installation Guide]
+- [AI Verify Evals Toolkit User Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-User-Guide)
+- [AI Verify Evals Toolkit Developer Guide to Create Custom Benchmark Tests]
 
 ## Process Checks Guides
 - [Process Checks Onboarding Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Onboarding-Guide)
