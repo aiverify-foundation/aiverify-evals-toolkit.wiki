@@ -131,9 +131,7 @@ The sample results are intended to help you understand what the model will be as
 
 ## 2.6 Managing the Selected Tests Panel
 
-![Expanded right panel showing all individual tests under Undesirable Content](images/fig06.jpg)
-
-*Figure 6 – Expanded right panel showing all individual tests under "Undesirable Content"*
+<img alt="Expanded right panel showing all individual tests under Undesirable Content" src="https://github.com/user-attachments/assets/9069aca7-b932-443c-a24c-f13f1921c3d3" />
 
 In the **Selected Tests** panel, click the expand arrow (▼) next to a bundle to view its individual tests.
 
@@ -141,10 +139,6 @@ Each test includes:
 
 - A **checkbox** to select or deselect the test
 - An **expand arrow (▼)** to view its description and prompt count
-
-![Deselecting individual tests from the right panel](images/fig07.jpg)
-
-*Figure 7 – Deselecting individual tests from the right panel*
 
 You can deselect individual tests without removing the entire bundle.
 
@@ -168,12 +162,11 @@ A **green tick (✓)** indicates that a section has been completed. A **red warn
 
 ---
 
-## 3.1 Section A — Enter Test Name and Description
+## 3.1 Section A — Enter Test Name
+<img alt="Enter Test Name" src="https://github.com/user-attachments/assets/1ae18496-55e9-4d92-a6f5-c384f2c665eb" />
 
 The first section asks you to provide:
-
 - **Test Name (required):** A descriptive name for your benchmark run
-- **Description:** An optional description of the test
 
 > 💡 **Tip:** Use a descriptive test name so you can easily identify the run later on the History page.
 
@@ -185,15 +178,13 @@ This section defines the LLM or application you want to evaluate.
 
 ### 3.2.1 Choose a Provider
 
-![LLM Provider dropdown showing available providers](images/fig08.jpg)
-
-*Figure 8 – LLM Provider dropdown showing available providers*
+<img alt="LLM Provider dropdown showing available providers" src="https://github.com/user-attachments/assets/f287be46-3357-48e0-be13-49ee3ce73272" />
 
 Click the **LLM Provider/Application Connector** dropdown to view the available options.
 
 You can choose from:
 
-- **Model Providers:** Pre-integrated model providers such as OpenAI or TogetherAI
+- **Model Providers:** Pre-integrated model providers such as OpenAI or OpenRouter
 - **Application Connections:** Applications that you have already configured, or can configure as a new connector
 
 ---
