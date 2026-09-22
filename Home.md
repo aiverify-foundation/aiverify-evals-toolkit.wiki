@@ -1,13 +1,13 @@
 <img alt="image" src="https://github.com/user-attachments/assets/12d3e0e1-f147-43b7-87d8-4c5baac30fe2" />
 <br/>
 
-# WELCOME TO PROJECT MOONSHOT'S WIKI
+# WELCOME TO AI VERIFY EVALS TOOLKIT'S WIKI
 Your comprehensive resource for deploying, customizing, and scaling AI safety testing for LLM-based applications.
 
 Whether you’re a application owner, compliance professional, CI/CD developer or test developer, these guides will help you harness Moonshot’s full potential—from seamless pipeline integration to creating custom tests tailored to your use case.
 
-# 🚀 Get Started with Moonshot
-Before jumping straight into the technical guides, below are some user personas Moonshot will be helpful towards. Do take a moment to consider which user persona you belong to.
+# 🚀 Get Started with AI Verify Evals Toolkit
+Before jumping straight into the technical guides, below are some user personas AI Verify Evals Toolkit will be helpful towards. Do take a moment to consider which user persona you belong to.
 
 ## What is your User Persona?
 
