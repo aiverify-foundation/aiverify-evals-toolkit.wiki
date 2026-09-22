@@ -1,6 +1,10 @@
-## AI Verify Evals Toolkit Installation Guide (Docker)
+# AI Verify Evals Toolkit Installation Guide
 
-This guide walks you through installation and starting AI Verify Evals Toolkit using Docker Desktop.
+This guide walks you through installation and starting AI Verify Evals Toolkit. 
+- The first section is for users using Docker Desktop. 
+- The second section is for developers to install and run the Toolkit from source code using Poetry.
+
+# AI Verify Evals Toolkit Installation Guide (Docker)
 
 ## Prerequisites
 
@@ -94,3 +98,87 @@ Run the command below (same as the installation step) to create a new `moonshot-
 ```bash
 docker run --detach --name moonshot-web --platform linux/amd64 -p 8000:8000 -v moonshot-cicd-data-volume:/var/lib/moonshot -e MOONSHOT_DB_PATH=/var/lib/moonshot/moonshot.db -e MOONSHOT_BENCHMARK_RESULTS_DIR=/var/lib/moonshot/results ghcr.io/aiverify-foundation/moonshot:latest moonshot-web
 ```
+
+
+# AI Verify Evals Toolkit Installation Guide (Poetry)
+
+> **Note:** The following installation guide is for installing and running Moonshot from source code.
+
+### 📋 Prerequisites
+
+Before installing Project Moonshot, ensure your environment meets the following requirements:
+
+#### 🚧 System Requirements
+
+- **Python:** Version 3.12 is required
+- **Operating System:** macOS or Linux (Ubuntu 22.04 LTS or later recommended). Windows users should leverage WSL2.
+- **Package Manager:** pip (updated to the latest version).
+- **Poetry**
+- **Git**
+- **NPM**
+- **Node:** Version 22
+
+### 🛠️ Step-by-Step Installation
+
+#### Step 1: Clone the Repository
+
+First, clone the Project Moonshot repository from GitHub to your local machine or build server:
+
+```bash
+git clone https://github.com/aiverify-foundation/moonshot-cicd.git
+cd moonshot-cicd
+```
+
+#### Step 2: Set Up a Virtual Environment
+
+We highly recommend using a virtual environment to avoid dependency conflicts with other Python packages:
+
+```bash
+# Create a virtual environment named 'moonshot-env'
+python3 -m venv moonshot-env
+
+# Activate the virtual environment
+# On macOS/Linux:
+source moonshot-env/bin/activate
+```
+
+#### Step 3: Install Dependencies
+
+Install the required packages and the Moonshot framework in editable mode:
+
+```bash
+# Ensure your current folder is in moonshot-cicd
+cd moonshot_core
+poetry install
+```
+
+Install for NodeJS to work:
+
+```bash
+cd ..
+cd moonshot_portal_app
+npm install
+```
+
+### 🚀 Start Server
+
+To run the server, you need to start the Python application and the NodeJS web server.
+
+1. Locate the `moonshot-cicd` directory.
+2. Make sure your virtual environment is activated.
+3. Start the servers with the below commands:
+
+```bash
+cd moonshot_core
+python run_api.py
+
+cd ..
+cd moonshot_portal_app
+npm run dev
+```
+
+### ✅ Verifying the Installation
+
+This will start the server at port 3000 on your local machine, and you can access the Moonshot web UI at [http://localhost:3000/](http://localhost:3000).
+
+> 👍 **Success:** If the installation was successful, you will see the landing page.
