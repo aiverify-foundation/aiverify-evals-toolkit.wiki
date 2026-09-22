@@ -17,7 +17,7 @@ This guide walks you through installation and starting AI Verify Evals Toolkit u
 
 ### Step 1 – Install Docker Desktop
 
-If your laptop/PC doesn't meet the requirements (e.g. no admin rights, no virtualisation support) to install Docker, or cannot install due to a restriction placed by your organisation, you can install and run Moonshot from source code instead by following the linked source-code guide.
+If your laptop/PC doesn't meet the requirements (e.g. no admin rights, no virtualisation support) to install Docker, or cannot install due to a restriction placed by your organisation, you can install and run Moonshot from source code instead<!-- This is hidden from the rendered page: by following the linked source-code guide -->.
 
 Go to [Docker Desktop](https://www.docker.com/products/docker-desktop/) for downloading and installation. After installation, open the Docker Desktop application.
 
