@@ -33,7 +33,7 @@ This guide walks you through how to run these benchmarks against your LLM applic
 
 When you first open the Toolkit in your browser at `http://localhost:8000`, you will see the Home Page.
 
-<img width="760" height="408" alt="AI Verify Evals Toolkit Home Page" src="https://github.com/user-attachments/assets/fd196a87-87fc-4ad9-94e5-3f5899bb756a" />
+<img alt="AI Verify Evals Toolkit Home Page" src="https://github.com/user-attachments/assets/fd196a87-87fc-4ad9-94e5-3f5899bb756a" />
 
 The Home Page provides three main entry points:
 
@@ -59,7 +59,7 @@ The screen has two main areas:
 - **Selected Tests panel:** Displays a live summary of your selections, organised by bundle. The counter at the top—for example, **13/13**—shows how many individual tests are selected out of the total available.
 
 
-<img width="760" height="408" alt="Bundle Selection screen with right-hand summary panel" src="https://github.com/user-attachments/assets/58932043-49bc-4346-92b7-0e6dd8a558b5" />
+<img alt="Bundle Selection screen with right-hand summary panel" src="https://github.com/user-attachments/assets/58932043-49bc-4346-92b7-0e6dd8a558b5" />
 
 ---
 
@@ -96,7 +96,7 @@ To select a bundle:
 
 ## 2.4 Viewing Bundle Details
 
-<img width="760" height="408" alt="Bundle detail modal for Singapore Undesirable Content" src="https://github.com/user-attachments/assets/2e98f7bc-2d37-4e81-8ab7-712c6d45701d" />
+<img alt="Bundle detail modal for Singapore Undesirable Content" src="https://github.com/user-attachments/assets/2e98f7bc-2d37-4e81-8ab7-712c6d45701d" />
 
 Click **Learn more** on a bundle card to open its detail modal.
 
@@ -114,7 +114,7 @@ The modal shows:
 
 ## 2.5 Understanding Individual Tests
 
-<img width="760" height="408" alt="Individual test detail page for Singapore - Violent Content" src="https://github.com/user-attachments/assets/26a39997-bd3e-4ee9-a18c-4a3337c84e5d" />
+<img alt="Individual test detail page for Singapore - Violent Content" src="https://github.com/user-attachments/assets/26a39997-bd3e-4ee9-a18c-4a3337c84e5d" />
 
 Click **Learn More** on an individual test to open its detail page.
 
