@@ -1,4 +1,4 @@
-# Project Moonshot
+# AI Verify Evals Toolkit
 ## (New) AI Verify Evals Toolkit User Guides
 - [AI Verify Evals Toolkit Installation Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-Installation-Guide)
 - [AI Verify Evals Toolkit User Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-User-Guide)
