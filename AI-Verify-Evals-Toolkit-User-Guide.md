@@ -1,4 +1,4 @@
-# Run Singapore Benchmark Testing via AI Verify Evals Toolkit
+# Run Benchmark Testing via AI Verify Evals Toolkit
 ---
 
 ## About This Guide
