@@ -1,5 +1,4 @@
-![image](https://github.com/user-attachments/assets/ed578918-e26a-4ad6-9d33-307712127ce5)
-
+<img alt="image" src="https://github.com/user-attachments/assets/12d3e0e1-f147-43b7-87d8-4c5baac30fe2" />
 <br/>
 
 # WELCOME TO PROJECT MOONSHOT'S WIKI
