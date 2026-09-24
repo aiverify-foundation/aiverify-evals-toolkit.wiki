@@ -1,63 +1,92 @@
 <img alt="image" src="https://github.com/user-attachments/assets/12d3e0e1-f147-43b7-87d8-4c5baac30fe2" />
-<br/>
+<p align="center">
+  <b></b>
+</p>
+<h1 align="center">AI Verify Evals Toolkit</h1>
+<p align="center">
+  A dashboard-first safety testing suite to benchmark LLM applications, built by the <a href="https://aiverifyfoundation.sg/">AI Verify Foundation</a> and <a href="https://www.imda.gov.sg/">IMDA</a>.
+</p>
+<p align="center">
+  <a href="https://github.com/aiverify-foundation/moonshot-cicd/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
+  <img src="https://img.shields.io/badge/python-3.12-blue.svg" alt="Python 3.12">
+  <a href="https://github.com/aiverify-foundation/moonshot-cicd/releases"><img src="https://img.shields.io/github/v/release/aiverify-foundation/moonshot-cicd" alt="Latest release"></a>
+  <a href="https://github.com/aiverify-foundation/moonshot-cicd/wiki"><img src="https://img.shields.io/badge/docs-wiki-informational" alt="Docs"></a>
+</p>
+<!--
+  TODO(highest priority): replace this comment with a screenshot or short GIF of the
+  human-in-the-loop review dashboard — this is the flagship product's primary surface
+  and currently has zero visual representation anywhere in the repo or wiki. This one
+  image will do more to convert a non-technical visitor than any paragraph below it.
+-->
+ 
+---
+ 
+## What's in this repo
+ 
+This repository contains **three products** built on a shared evaluation engine, aimed at three different user personas. Find yours:
+ 
+<table>
+<tr>
+<td width="34%" valign="top">
 
-# WELCOME TO AI VERIFY EVALS TOOLKIT'S WIKI
-Your comprehensive resource for deploying, customizing, and scaling AI safety testing for LLM-based applications.
+### AI Verify Evals Toolkit
 
-Whether you’re a application owner, compliance professional, CI/CD developer or test developer, these guides will help you harness Moonshot’s full potential—from seamless pipeline integration to creating custom tests tailored to your use case.
+**For: product managers, domain experts, risk/business reviewers — no coding required**
 
-# 🚀 Get Started with AI Verify Evals Toolkit
-Before jumping straight into the technical guides, below are some user personas AI Verify Evals Toolkit will be helpful towards. Do take a moment to consider which user persona you belong to.
+Run benchmark tests through a dashboard, review flagged results, and override an automated verdict with your own judgment and a recorded reason. Confidence intervals tell you how much to trust a result, not just what the score was.
+ 
+**[→ Start here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-User-Guide)**
+ 
+</td>
+<td width="33%" valign="top">
+  
+### Moonshot CI/CD
 
-## What is your User Persona?
+**For: developers integrating safety testing into a pipeline**
+ 
+The CLI and automation engine underneath the toolkit. Run benchmark + red-team suites as a pipeline step, gate merges on results, and store output natively in S3. Ships with a GitHub Actions example and an AWS CodeBuild CloudFormation template.
+ 
+**[→ CI/CD quick start](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment)**
+ 
+</td>
+<td width="33%" valign="top">
 
-### 📲 Application Owner
-As an Application Owner, ensuring the safety of your LLM-based AI applications for your users is important as it carries real reputational and even financial risks. However, developing the right safety tests for your application can be expensive -- and executing them incorrectly can mislead your decision-making.
+### Process Checks
 
-**AI Verify Evals Toolkit** solves these problems by offering:
-- A list of benchmark tests that are curated by IMDA in Singapore, including two benchmarks that are Singapore-specific.
-- An easy-to-follow workflow that offers UX with an emphasis in high-trustworthy results, including selecting sample size based on statistical requirements, and overriding mistakes by auto-evaluator.
-
-Follow our [installation guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-Installation-Guide)  and [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-User-Guide) to get started.
-
-<br/>
-
-### 🧑🏻‍🔬 AI Governance and Compliance
-For governance, audit or internal compliance officers, we provide a web-based application that is aligned with the AI Verify Testing Framework -- AI Verify Process Checks for Generative AI. This application enables you to assess the responsible implementation of AI systems against 11 internationally recognized AI governance principles, and generate a summary report for audit and validation.
-
-This application is available as a separate Docker image that compliance folks can easily download and deploy in your laptop.
-
-- To understand how you can use the Process Checks application, you can check out this [onboarding guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Onboarding-Guide).
-- Alternatively, you can download the [Quick Start Guide here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Quick-Start-Guide) to get yourself up and running.
-- For more information on AI Verify Testing Framework, be sure to check out the [framework here](https://aiverifyfoundation.sg/what-is-ai-verify/).
-<br/>
-
-### 🤖 CI/CD Developer
-If you are a CI/CD developer tasked to run safety tests on your LLM-based AI applications as part of your CI/CD workflow before production, you can use the legacy Moonshot CI/CD.
-- Check out this [deployment guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment) to understand how you can easily deploy Moonshot in any CI/CD pipelines.
-- For organizations using **_AWS CodeBuild_**, you can check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-AWS-CodeBuild-Deployment) instead.
-- There will be certain configurations required to operationalize Moonshot in your pipeline, so be sure to check out the [configuration guide here](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations) and [user guide to run Moonshot test](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
-<br/>
+**For: governance and compliance teams**
+ 
+A web app that maps test evidence from this toolkit against 11 internationally recognized AI governance principles, for audit and regulatory review.
+ 
+**[→ Process Checks guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Onboarding-Guide)**
+ 
+</td>
+</tr>
+</table>
 
 
-### 🧑🏻‍🔬 Test Developer
-Are you an AI practitioner tasked to develop tests specific to the application use case in your organization? We've created the following to assist you:
-- [Expert Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests) to develop your own Moonshot-compatible custom benchmark tests and red teaming agents.
-- Every test requires proper evaluation to be effective, so be sure to check out this [guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Evaluation-Metrics).
-- Other guides that you may find helpful:
-    - To connect to your application end point, you can check out this [create custom endpoint guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors).
-    - To configure your tests, you can check out this [configuration guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Moonshot-Configurations).
-    - To run the tests, you can check out this [user guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Running-Moonshot-Tests).
-<br/>
+## Why teams use it
+ 
+- **A human always has the last word.** LLM-as-judge scoring is fast but fallible. Any verdict can be reviewed, annotated, and overridden in the dashboard — producing an auditable trail instead of a black-box score.
+- **Confidence intervals, not just a single number.** LLM outputs vary run to run. Results are reported with statistical confidence so a risk estimate carries a stated margin of uncertainty.
+- **Four risk areas, aligned to IMDA's Starter Kit** for LLM-based app testing: hallucination, undesirable content, data disclosure, and adversarial vulnerabilities.
+- **Extensible** — bring your own connectors, evaluation metrics, and datasets rather than being limited to the bundled suite.
 
+<img alt="image" src="https://github.com/user-attachments/assets/d6a98681-0e2e-4a25-9b33-a2f1d72d6b0b" />
 
-### 🔍 Explore Our Resources
-Alternatively, you can go straight to our onboarding and users guides under the `Moonshot User Guides` section.
-<br/>
+## Quick start with Docker (AI Verify Evals Toolkit)
+```bash
+docker run --detach --name moonshot-web --platform linux/amd64 -p 8000:8000 -v moonshot-cicd-data-volume:/var/lib/moonshot -e MOONSHOT_DB_PATH=/var/lib/moonshot/moonshot.db -e MOONSHOT_BENCHMARK_RESULTS_DIR=/var/lib/moonshot/results ghcr.io/aiverify-foundation/moonshot:latest moonshot-web
+```
+Lood the homepage via `localhost:8000`
 
-### 🔧 For **Advanced Customization**, the following guides would be extremely helpful:
-- [Create and Connect to Custom Endpoints](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors).
-- [Create Custom Evaluation Metrics](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Evaluation-Metrics).
-- [Create Custom Tests from scratch](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests).
+## Documentation, by role
+ 
+| If you are a... | Start here |
+|---|---|
+| **Business/product reviewer** using the dashboard |[Installation Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-Installation-Guide) · [User Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-User-Guide) |
+| **Developer** wiring this into CI/CD | [Onboarding Guide for CI/CD Deployment](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Onboarding-Guide-for-CI-CD-Deployment) |
+| **Test developer** building custom tests | [Create Custom Moonshot Tests](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Moonshot-Tests) · [Custom Evaluation Metrics](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Evaluation-Metrics) · [Custom Connectors](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Create-Custom-Connectors) |
+| **Governance/compliance** consuming results as evidence | [Process Checks Quick Start Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/Process-Checks-Quick-Start-Guide) |- **Comprehensive Test Result** in the widely-accepted `.json` format for easy read/write. Moonshot's result files are also compatible with the [AI Verify Testing Framework](https://aiverifyfoundation.sg/what-is-ai-verify/) and can be used to generate a business-ready summary report for internal compliance.
+
 
 
