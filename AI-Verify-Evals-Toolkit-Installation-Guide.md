@@ -44,7 +44,8 @@ Click on the lower-right terminal icon to open a terminal panel with a new termi
 Paste the following command in the terminal and press enter to run. This command will download and run the latest Moonshot Docker image and make it accessible via `localhost:8000`.
 
 ```bash
-docker run --detach --name moonshot-web --platform linux/amd64 -p 8000:8000 -v moonshot-cicd-data-volume:/var/lib/moonshot -e MOONSHOT_DB_PATH=/var/lib/moonshot/moonshot.db -e MOONSHOT_BENCHMARK_RESULTS_DIR=/var/lib/moonshot/results ghcr.io/aiverify-foundation/moonshot:latest moonshot-web
+docker run --detach --name aiverify-evals-toolkit --platform linux/amd64 -p 8000:8000 -v moonshot-cicd-data-volume:/var/lib/moonshot -e MOONSHOT_DB_PATH=/var/lib/moonshot/moonshot.db -e MOONSHOT_BENCHMARK_RESULTS_DIR=/var/lib/moonshot/results ghcr.io/aiverify-foundation/aiverify-evals-toolkit:latest moonshot-web
+
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/a74f42b6-fb39-4374-a612-b4a2745f9d11" />
 
