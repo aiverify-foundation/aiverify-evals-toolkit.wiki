@@ -32,8 +32,7 @@ This guide walks you through how to run these benchmarks against your LLM applic
 # 1. The Home Page
 
 When you first open the Toolkit in your browser at `http://localhost:8000`, you will see the Home Page.
-
-<img alt="AI Verify Evals Toolkit Home Page" src="https://github.com/user-attachments/assets/fd196a87-87fc-4ad9-94e5-3f5899bb756a" />
+<img alt="AI Verify Evals Toolkit Home Page" src="https://github.com/user-attachments/assets/8b611c9e-f7bb-4b76-af17-7d0b7b6f3de1" />
 
 The Home Page provides three main entry points:
 
