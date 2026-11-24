@@ -57,8 +57,7 @@ Ensure the container is running (green status icon) and then click on `8000:8000
 
 <img alt="image" src="https://github.com/user-attachments/assets/94e43f15-d16a-4f84-a644-d7f7a84f249d" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/315a74f4-bcc6-4de6-a50b-3e29844dc3a6" />
-
+<img alt="image" src="https://github.com/user-attachments/assets/9f3a1b19-a31e-4be9-ab4f-c0dac6b263bf" />
 
 ## Upgrade to the Latest Version
 
