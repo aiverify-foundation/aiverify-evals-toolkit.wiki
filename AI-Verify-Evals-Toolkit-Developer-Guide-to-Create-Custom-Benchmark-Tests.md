@@ -4,9 +4,8 @@
 This guide explains how to plug a new benchmark test into the system, add a new metric (evaluation logic), and configure an evaluator (LLM-as-a-Judge) to judge outputs. It assumes that you are running moonshot-cicd from source. Follow below instructions to access our latest unreleased code:
 
 ```bash
-git clone https://github.com/aiverify-foundation/moonshot-cicd.git
-cd moonshot-cicd
-git checkout dev_main
+git clone https://github.com/aiverify-foundation/aiverify-evals-toolkit.git
+cd aiverify-evals-toolkit
 ```
 
 ## Terminology
@@ -154,17 +153,17 @@ Add custom benchmarks to Moonshot container on Docker Desktop.
 
 From Docker Desktop, ensure the Moonshot container is running, click on the "…" button under Actions to open up the menu, then click "View files".
 
-<img alt="image" src="https://github.com/user-attachments/assets/3bbdc075-e38c-4f43-a68d-35d233bec9bd" />
+<img alt="image" src="https://github.com/user-attachments/assets/4efb2b8d-8539-4767-9771-a02a5befcabd" />
 
 #### Step 2: Add custom benchmarks and metrics to `/app` directory
 
 Navigate to the `/app` directory — this directory reflects the same directory structure as `moonshot_core` from source code. Add your custom benchmarks and metrics in this directory.
 
-<img alt="image" src="https://github.com/user-attachments/assets/8306faf8-7596-4b49-a5aa-512dd274749a" />
+<img alt="image" src="https://github.com/user-attachments/assets/2a8289d1-8868-4d28-9c01-86c8ac7f4dd6" />
 
 #### Step 3: Restart container for Moonshot to ingest the changes to DB and reflect it on UI
 
-<img alt="image" src="https://github.com/user-attachments/assets/f27ee069-b02a-4297-85b4-205e174fdb4e" />
+<img alt="image" src="https://github.com/user-attachments/assets/032e65fd-c12a-42b2-97eb-5c53d3fc8eca" />
 
 #### [Optional] Step 4: Create a Docker image from an existing container using `docker commit` command
 
