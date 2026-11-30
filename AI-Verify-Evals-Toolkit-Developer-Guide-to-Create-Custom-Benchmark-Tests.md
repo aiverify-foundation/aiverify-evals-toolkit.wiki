@@ -141,7 +141,7 @@ Conventions:
 - `dataset` must match `<dataset_id>.json` under `data/datasets/`.
 - `metric.name` must be the metric module file name — the same stem as `src/adapters/metric/<name>.py` (e.g. `refusal_adapter`, `accuracy_adapter`).
 
-### 4. How to upload custom benchmark into AI Verify Evals Toolkit docker container
+### 4. Import custom benchmark tests into AI Verify Evals Toolkit docker container
 
 > Follow this guide to run AI Verify Evals Toolkit with official docker images: [AI Verify Evals Toolkit Installation Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-Installation-Guide)
 
