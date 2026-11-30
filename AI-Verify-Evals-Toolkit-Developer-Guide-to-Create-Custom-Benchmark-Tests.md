@@ -165,26 +165,4 @@ Navigate to the `/app` directory — this directory reflects the same directory 
 #### 4.3. Restart container for Moonshot to ingest the changes to DB and reflect it on UI
 
 <img alt="image" src="https://github.com/user-attachments/assets/032e65fd-c12a-42b2-97eb-5c53d3fc8eca" />
-
-#### 4.4. [Optional] Create a Docker image from an existing container using `docker commit` command
-
-This command saves the current state, file changes, and settings of a container into a brand-new image.
-
-1. **Find your container ID or name.** List your running containers to get the correct name or ID:
-
-   ```bash
-   docker ps
-   ```
-
-2. **Commit the container to a new image.** Run the `docker container commit` command, providing your container identifier and the desired name for your new image:
-
-   ```bash
-   docker commit my-running-container my-custom-image:v1
-   ```
-
-3. **Verify the new image.** Check your local image registry to confirm it was created successfully:
-
-   ```bash
-   docker images
-   ```
 </content>
