@@ -166,7 +166,7 @@ Navigate to the `/app` directory — this directory reflects the same directory 
 
 <img alt="image" src="https://github.com/user-attachments/assets/032e65fd-c12a-42b2-97eb-5c53d3fc8eca" />
 
-#### [Optional] 4.4. Create a Docker image from an existing container using `docker commit` command
+#### 4.4. [Optional] Create a Docker image from an existing container using `docker commit` command
 
 This command saves the current state, file changes, and settings of a container into a brand-new image.
 
