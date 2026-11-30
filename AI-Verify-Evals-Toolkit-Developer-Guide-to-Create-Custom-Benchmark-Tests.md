@@ -1,7 +1,7 @@
 
 ## Introduction
 
-This guide explains how to plug a new benchmark test into the system, add a new metric (evaluation logic), and configure an evaluator (LLM-as-a-Judge) to judge outputs. It assumes that you are running moonshot-cicd from source. Follow below instructions to access our latest unreleased code:
+This guide explains how to plug a new benchmark test into the system, add a new metric (evaluation logic), and configure an evaluator (LLM-as-a-Judge) to judge outputs. Follow below instructions:
 
 ```bash
 git clone https://github.com/aiverify-foundation/aiverify-evals-toolkit.git
