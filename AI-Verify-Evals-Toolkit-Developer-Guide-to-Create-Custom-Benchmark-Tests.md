@@ -26,7 +26,7 @@ cd aiverify-evals-toolkit
 | 1. | Add dataset json file into `moonshot_core/data/datasets` directory |
 | 2. | [OPTIONAL] Adding custom metric:<br>2.1. Add `<metric_name>.py` implementing MetricPort<br>2.2. Add metric block with Evaluator configuration in `moonshot_config.yaml` |
 | 3. | Add YAML test under bundle in `data/test_configs/shared.yaml` |
-| 4. | Validate — Run test on Moonshot Web UI |
+| 4. | Upload to aiverify-evals-toolkit container and validate it by running a test run |
 
 ### 1. Add Dataset File
 
