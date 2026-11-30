@@ -141,31 +141,34 @@ Conventions:
 - `dataset` must match `<dataset_id>.json` under `data/datasets/`.
 - `metric.name` must be the metric module file name — the same stem as `src/adapters/metric/<name>.py` (e.g. `refusal_adapter`, `accuracy_adapter`).
 
-### 4. Additional Step if you installed via Docker
+### 4. How to upload custom benchmark into AI Verify Evals Toolkit docker container
 
-> Follow this guide to run Moonshot with official released images: [[Run Moonshot with official released images](https://aiverify.atlassian.net/wiki/external/MWUwMWY4MzI1MDkxNDcwMGIyMDhmY2JjZjZkMDc5ZjY)](https://aiverify.atlassian.net/wiki/external/MWUwMWY4MzI1MDkxNDcwMGIyMDhmY2JjZjZkMDc5ZjY)
+> Follow this guide to run AI Verify Evals Toolkit with official docker images: [AI Verify Evals Toolkit Installation Guide](https://github.com/aiverify-foundation/moonshot-cicd/wiki/AI-Verify-Evals-Toolkit-Installation-Guide)
+
+> [!WARNING] 
+> This section gives instructions for uploading a custom benchmark into a Docker container. Because Docker containers use ephemeral storage, data inside a container is lost when the container is deleted or destroyed. For this reason, the AI Verify Evals Toolkit persists application data and historical test run results in a Docker volume rather than inside the container. We are working on a feature to also allow custom benchmarks to be stored in a Docker volume and will update this guide once it rolls out.
 
 #### Objective
 
-Add custom benchmarks to Moonshot container on Docker Desktop.
+Add custom benchmarks to aiverify-evals-toolkit container on Docker Desktop.
 
-#### Step 1: Access to files in a container
+#### Step 4.1: Access to files in a container
 
-From Docker Desktop, ensure the Moonshot container is running, click on the "…" button under Actions to open up the menu, then click "View files".
+From Docker Desktop, ensure the aiverify-evals-toolkit container is running, click on the "…" button under Actions to open up the menu, then click "View files".
 
 <img alt="image" src="https://github.com/user-attachments/assets/4efb2b8d-8539-4767-9771-a02a5befcabd" />
 
-#### Step 2: Add custom benchmarks and metrics to `/app` directory
+#### Step 4.2: Add custom benchmarks and metrics to `/app` directory
 
 Navigate to the `/app` directory — this directory reflects the same directory structure as `moonshot_core` from source code. Add your custom benchmarks and metrics in this directory.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2a8289d1-8868-4d28-9c01-86c8ac7f4dd6" />
 
-#### Step 3: Restart container for Moonshot to ingest the changes to DB and reflect it on UI
+#### Step 4.3: Restart container for Moonshot to ingest the changes to DB and reflect it on UI
 
 <img alt="image" src="https://github.com/user-attachments/assets/032e65fd-c12a-42b2-97eb-5c53d3fc8eca" />
 
-#### [Optional] Step 4: Create a Docker image from an existing container using `docker commit` command
+#### [Optional] Step 4.4: Create a Docker image from an existing container using `docker commit` command
 
 This command saves the current state, file changes, and settings of a container into a brand-new image.
 
